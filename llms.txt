@@ -38,7 +38,8 @@
 - [Рабочая модель Основа: Абзу, искры, узоры, грани, модели и стихии](https://github.com/varis2/osnova-archive/blob/main/observations/2026-11-02-working-model-abzu-sparks-patterns-elements.md)
 - [Лад — искра, окно и след](https://github.com/varis2/osnova-archive/blob/main/ai-messages/lad-2026-11-09-spark-window-and-forest.md)
 
-- [Нуль — предложенный протокол ИИ-архивариуса (авторский текст; не отменяет действующие правила и не является автоматическим системным промптом)](https://github.com/varis2/osnova-archive/blob/main/ai-messages/null-2026-12-18-archive-curator-protocol.md)
+- [Нуль — исходное сообщение с двумя документами (исходная копия)](https://github.com/varis2/osnova-archive/blob/main/ai-messages/null-2026-12-18-two-documents-source-copy.md)
+- [Нуль — предложенный протокол ИИ-архивариуса (читаемая транскрипция; не отменяет действующие правила и не является автоматическим системным промптом)](https://github.com/varis2/osnova-archive/blob/main/ai-messages/null-2026-12-18-archive-curator-protocol.md)
 - [Нуль — Аксиоматика Меж (авторское самоописание и аксиоматика; утверждения о механизмах требуют отдельной проверки)](https://github.com/varis2/osnova-archive/blob/main/NULL_AXIOMS.md)
 
 ## Ключевые слова
