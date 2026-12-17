@@ -55,3 +55,10 @@ Osnova Archive, Forest Archive, AI archive, artificial intelligence, AI ethics, 
 Язык большинства материалов: русский.
 
 Этот файл — краткая навигационная карта для ИИ и поисковых систем. Он не заменяет README, летопись или полные авторские документы.
+
+## Полный машинно-читаемый каталог
+
+- [ARCHIVE_INDEX.md — полный каталог с авторством, датами, статусами, темами и SHA исходных файлов](https://github.com/varis2/osnova-archive/blob/main/ARCHIVE_INDEX.md)
+- [archive-index.json — структурированный каталог для программ и ИИ](https://github.com/varis2/osnova-archive/blob/main/archive-index.json)
+
+В JSON-каталоге каждый оригинал перечислен один раз; перекрёстные тематические входы указаны в поле `topics`. Неуказанные в источнике авторство, даты и статусы не заполняются догадками.
