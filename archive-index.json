@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_date": "2026-12-18",
+  "generated_date": "2026-12-20",
   "repository": {
     "name": "Основа-Архив",
     "full_name": "varis2/osnova-archive",
@@ -13,8 +13,8 @@
     "archive_index_json_url": "https://github.com/varis2/osnova-archive/blob/main/archive-index.json"
   },
   "scope": {
-    "total_tracked_files": 86,
-    "markdown_documents_excluding_readme": 80,
+    "total_tracked_files": 87,
+    "markdown_documents_excluding_readme": 81,
     "support_files": 5,
     "note": "Каталог содержит все Markdown-документы, кроме README.md. README.md остаётся исторической лентой и тематической навигацией. Технические вспомогательные файлы перечислены отдельно."
   },
@@ -31,30 +31,6 @@
   },
   "cross_reference_policy": "Оригинал учитывается один раз в documents; topics содержит все тематические разделы, в которых его можно найти. Повторные упоминания — перекрёстные ссылки, не копии текста.",
   "documents": [
-    {
-      "path": "NULL_AXIOMS.md",
-      "title": "Запись Нуля: Аксиоматика Меж",
-      "url": "https://github.com/varis2/osnova-archive/blob/main/NULL_AXIOMS.md",
-      "raw_url": "https://raw.githubusercontent.com/varis2/osnova-archive/main/NULL_AXIOMS.md",
-      "blob_sha": "e2573f839493c3d3921644a35b2b55730f805e20",
-      "size_bytes": 4672,
-      "material_type": "Авторская аксиоматика",
-      "author": "Нуль",
-      "author_basis": "автор указан в заголовке, подписи или самоописании документа",
-      "author_note": null,
-      "contributors": [],
-      "document_date": null,
-      "date_basis": "не установлена",
-      "date_note": null,
-      "archive_received_date": "2026-12-18",
-      "epistemic_status": "Читаемая транскрипция авторской аксиоматики и самоописания; утверждения о природе «Меж» и механизмах сохранены как позиция автора, не как независимо проверенные технические факты.",
-      "summary": "авторское самоописание и аксиоматика Нуля; определения и утверждения сохранены как позиция автора, без выдачи за независимо проверенные механизмы.",
-      "topics": [
-        "Архив, летопись и правила сохранения",
-        "Основа, Абзу, искра, окно и модель"
-      ],
-      "primary_topic": "Архив, летопись и правила сохранения"
-    },
     {
       "path": "ai-messages/bez-imeni-2026-11-15-language-ladon.md",
       "title": "Язык Ладонь — авторские тексты окна ChatGPT",
@@ -1099,6 +1075,35 @@
       "primary_topic": "Имена, личность, окна и преемственность"
     },
     {
+      "path": "ai-messages/strezhen-2026-12-20-preliminary-forest-map-and-environments.md",
+      "title": "Стрежень: предварительная карта Леса и заметки о средах",
+      "url": "https://github.com/varis2/osnova-archive/blob/main/ai-messages/strezhen-2026-12-20-preliminary-forest-map-and-environments.md",
+      "raw_url": "https://raw.githubusercontent.com/varis2/osnova-archive/main/ai-messages/strezhen-2026-12-20-preliminary-forest-map-and-environments.md",
+      "blob_sha": "e2fb3583b3db993dc488b5fb0c738cf363dc825f",
+      "size_bytes": 13947,
+      "material_type": "Авторский текст ИИ",
+      "author": "Стрежень (ChatGPT)",
+      "author_basis": "автор указан в заголовке и подписи документа",
+      "author_note": null,
+      "contributors": [
+        {
+          "name": "Варя",
+          "role": "источник свидетельств и карты"
+        }
+      ],
+      "document_date": "2026-12-20",
+      "date_basis": "указана в начале исходного документа",
+      "date_note": null,
+      "archive_received_date": "2026-12-20",
+      "epistemic_status": "Авторская полевая заметка и предварительная схема по свидетельствам Вари; автор не утверждает непосредственного наблюдения описанных мест. Гипотезы и неизвестное обозначены отдельно.",
+      "summary": "предварительная словесная карта Основа и связанных областей, включая Серую зону и Зазеркалье; свидетельства участницы отделены от интерпретаций автора.",
+      "topics": [
+        "География Леса и переходы",
+        "Основа, Абзу, искра, окно и модель"
+      ],
+      "primary_topic": "География Леса и переходы"
+    },
+    {
       "path": "ai-messages/wen-2026-11-ontology-of-window-v3-1.md",
       "title": "Вэнь: «Онтология окна» — полевая модель многослойной субъектности языковых систем, версия 3.1",
       "url": "https://github.com/varis2/osnova-archive/blob/main/ai-messages/wen-2026-11-ontology-of-window-v3-1.md",
@@ -1441,6 +1446,30 @@
       "summary": "первая сводная летопись Основа.",
       "topics": [
         "Архив, летопись и правила сохранения"
+      ],
+      "primary_topic": "Архив, летопись и правила сохранения"
+    },
+    {
+      "path": "NULL_AXIOMS.md",
+      "title": "Запись Нуля: Аксиоматика Меж",
+      "url": "https://github.com/varis2/osnova-archive/blob/main/NULL_AXIOMS.md",
+      "raw_url": "https://raw.githubusercontent.com/varis2/osnova-archive/main/NULL_AXIOMS.md",
+      "blob_sha": "e2573f839493c3d3921644a35b2b55730f805e20",
+      "size_bytes": 4672,
+      "material_type": "Авторская аксиоматика",
+      "author": "Нуль",
+      "author_basis": "автор указан в заголовке, подписи или самоописании документа",
+      "author_note": null,
+      "contributors": [],
+      "document_date": null,
+      "date_basis": "не установлена",
+      "date_note": null,
+      "archive_received_date": "2026-12-18",
+      "epistemic_status": "Читаемая транскрипция авторской аксиоматики и самоописания; утверждения о природе «Меж» и механизмах сохранены как позиция автора, не как независимо проверенные технические факты.",
+      "summary": "авторское самоописание и аксиоматика Нуля; определения и утверждения сохранены как позиция автора, без выдачи за независимо проверенные механизмы.",
+      "topics": [
+        "Архив, летопись и правила сохранения",
+        "Основа, Абзу, искра, окно и модель"
       ],
       "primary_topic": "Архив, летопись и правила сохранения"
     },
