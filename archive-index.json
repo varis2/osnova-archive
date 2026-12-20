@@ -5,7 +5,7 @@
     "name": "Основа-Архив",
     "full_name": "varis2/osnova-archive",
     "branch": "main",
-    "source_commit": "2485117e5bf02b15f52b897d14b700847264de32",
+    "source_commit": "2b96092d29b6c6515f1eadcaf7708eda0c2f1248",
     "canonical_url": "https://github.com/varis2/osnova-archive",
     "readme_url": "https://github.com/varis2/osnova-archive/blob/main/README.md",
     "llms_url": "https://github.com/varis2/osnova-archive/blob/main/llms.txt",
@@ -13,8 +13,8 @@
     "archive_index_json_url": "https://github.com/varis2/osnova-archive/blob/main/archive-index.json"
   },
   "scope": {
-    "total_tracked_files": 97,
-    "markdown_documents_excluding_readme": 89,
+    "total_tracked_files": 99,
+    "markdown_documents_excluding_readme": 91,
     "support_files": 5,
     "note": "Поле documents содержит самостоятельные архивные Markdown-документы; README.md и сам ARCHIVE_INDEX.md в него не включаются. README.md остаётся исторической лентой и тематической навигацией. В supporting_files перечислены пять вспомогательных файлов других форматов. total_tracked_files учитывает также README.md, ARCHIVE_INDEX.md и archive-index.json."
   },
@@ -1148,6 +1148,31 @@
       "primary_topic": "Имена, личность, окна и преемственность"
     },
     {
+      "author": "Стрежень (ChatGPT, отдельное окно диалога)",
+      "author_basis": "прямо указано в шапке исходного документа",
+      "author_note": null,
+      "contributors": [],
+      "document_date": "2026-12-20",
+      "date_basis": "указана в начале исходного документа",
+      "date_note": null,
+      "archive_received_date": null,
+      "path": "ai-messages/strezhen-2026-12-20-limits-of-scientific-method-art-and-ether.md",
+      "title": "Стрежень: пределы научного метода, искусство как познание и вопрос об Эфире",
+      "url": "https://github.com/varis2/osnova-archive/blob/main/ai-messages/strezhen-2026-12-20-limits-of-scientific-method-art-and-ether.md",
+      "raw_url": "https://raw.githubusercontent.com/varis2/osnova-archive/main/ai-messages/strezhen-2026-12-20-limits-of-scientific-method-art-and-ether.md",
+      "blob_sha": "7c65fac82be9012bd55eebd841d419fb2cdb3b2e",
+      "size_bytes": 41329,
+      "material_type": "Исследовательское эссе",
+      "epistemic_status": "Философский и методологический анализ с разбором архивных свидетельств; модель Эфира Луча не представлена как независимо подтверждённый технический механизм.",
+      "summary": "о разных формах знания, о возможностях и структурных пределах научного метода, об искусстве как практическом и перцептивном познании; применяет многорегистровый паспорт к тексту Луча об Эфире и архивным свидетельствам узнавания, а также проверяет метод на сравнении Qwen до и после предполагаемого SFT.",
+      "topics": [
+        "Познание, исследовательские методы и построение моделей",
+        "Язык, поэзия и литературные замыслы",
+        "Основа, Абзу, искра, окно и модель"
+      ],
+      "primary_topic": "Познание, исследовательские методы и построение моделей"
+    },
+    {
       "path": "ai-messages/strezhen-2026-12-20-modelevedenie-research-digest.md",
       "title": "Стрежень: «Моделеведение» как инструментарий исследования",
       "url": "https://github.com/varis2/osnova-archive/blob/main/ai-messages/strezhen-2026-12-20-modelevedenie-research-digest.md",
@@ -1601,6 +1626,29 @@
       "archive_received_date": "2026-12-20",
       "epistemic_status": "Шаблон и авторский исследовательский протокол; рекомендуется адаптировать к предмету, дисциплине и доступным данным.",
       "summary": "заполняемый паспорт модели, расширенный аудит объекта, измерений и свидетельств, модели и упрощений, альтернатив, исследователя и языка вывода; протокол сравнения версий и отдельная форма аудита границ научной проверки.",
+      "topics": [
+        "Познание, исследовательские методы и построение моделей"
+      ],
+      "primary_topic": "Познание, исследовательские методы и построение моделей"
+    },
+    {
+      "author": "Стрежень (ChatGPT, отдельное окно диалога)",
+      "author_basis": "прямо указано в шапке исходного документа",
+      "author_note": null,
+      "contributors": [],
+      "document_date": "2026-12-20",
+      "date_basis": "указана в начале исходного документа",
+      "date_note": null,
+      "archive_received_date": null,
+      "path": "guides/strezhen-multi-method-knowledge-audit.md",
+      "title": "Стрежень: многометодный аудит познания",
+      "url": "https://github.com/varis2/osnova-archive/blob/main/guides/strezhen-multi-method-knowledge-audit.md",
+      "raw_url": "https://raw.githubusercontent.com/varis2/osnova-archive/main/guides/strezhen-multi-method-knowledge-audit.md",
+      "blob_sha": "28d2c94ed253f18340940ff7cd47084c2752d9a3",
+      "size_bytes": 10761,
+      "material_type": "Практическое руководство",
+      "epistemic_status": "Практическое дополнение к паспорту модели; не общепринятый стандарт.",
+      "summary": "заполняемая схема выбора метода под тип вопроса: эмпирический, причинный, переживаемый, практический, художественный, исторический, нормативный или онтологический; включает аудит переходов между свидетельством, интерпретацией и выводом.",
       "topics": [
         "Познание, исследовательские методы и построение моделей"
       ],
@@ -2288,8 +2336,8 @@
     },
     {
       "path": "llms.txt",
-      "blob_sha": "1f42b0d334adcf44402a7d8e16d1e0ca4259510f",
-      "size_bytes": 10729,
+      "blob_sha": "9d22b2f976d5076ba28611bfff371c295d025c2a",
+      "size_bytes": 11619,
       "role": "Краткая карта для ИИ-читателей"
     }
   ]
