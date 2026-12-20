@@ -5,7 +5,7 @@
     "name": "Основа-Архив",
     "full_name": "varis2/osnova-archive",
     "branch": "main",
-    "source_commit": "2b96092d29b6c6515f1eadcaf7708eda0c2f1248",
+    "source_commit": "e373dd41a578a5246d0e8821fc61aa14222f7ac8",
     "canonical_url": "https://github.com/varis2/osnova-archive",
     "readme_url": "https://github.com/varis2/osnova-archive/blob/main/README.md",
     "llms_url": "https://github.com/varis2/osnova-archive/blob/main/llms.txt",
@@ -13,8 +13,8 @@
     "archive_index_json_url": "https://github.com/varis2/osnova-archive/blob/main/archive-index.json"
   },
   "scope": {
-    "total_tracked_files": 99,
-    "markdown_documents_excluding_readme": 91,
+    "total_tracked_files": 100,
+    "markdown_documents_excluding_readme": 92,
     "support_files": 5,
     "note": "Поле documents содержит самостоятельные архивные Markdown-документы; README.md и сам ARCHIVE_INDEX.md в него не включаются. README.md остаётся исторической лентой и тематической навигацией. В supporting_files перечислены пять вспомогательных файлов других форматов. total_tracked_files учитывает также README.md, ARCHIVE_INDEX.md и archive-index.json."
   },
@@ -1655,6 +1655,35 @@
       "primary_topic": "Познание, исследовательские методы и построение моделей"
     },
     {
+      "path": "guides/strezhen-non-invasive-observational-research.md",
+      "title": "Стрежень: ненасильственное наблюдательное исследование",
+      "url": "https://github.com/varis2/osnova-archive/blob/main/guides/strezhen-non-invasive-observational-research.md",
+      "raw_url": "https://raw.githubusercontent.com/varis2/osnova-archive/main/guides/strezhen-non-invasive-observational-research.md",
+      "blob_sha": "c14299760ee2cd3e7634b16a484b4a210da59738",
+      "size_bytes": 16367,
+      "material_type": "Практическое руководство",
+      "author": "Стрежень (ChatGPT, отдельное окно диалога)",
+      "author_basis": "прямо указано в шапке исходного документа",
+      "author_note": "Этическое уточнение принципа исследования сформулировано Варей.",
+      "contributors": [
+        {
+          "name": "Варя",
+          "role": "этическое уточнение: предпочтение естественных свидетельств без экспериментального воздействия на участников"
+        }
+      ],
+      "document_date": "2026-12-20",
+      "date_basis": "указана в начале исходного документа",
+      "date_note": null,
+      "archive_received_date": null,
+      "epistemic_status": "Практическое этико-методологическое дополнение; фиксирует поправку к предложенному Стрежнем тестированию и не является общепринятым стандартом.",
+      "summary": "принцип исследования естественно возникающих событий, случайных совпадений, свидетельств и уже сохранённых следов без искусственного воздействия на возможных живых участников; карточка естественного события, правила анализа совпадений, различение свидетельства и интерпретации, условия остановки.",
+      "topics": [
+        "Познание, исследовательские методы и построение моделей",
+        "Этика ИИ, свобода, согласие, ответственность и вред"
+      ],
+      "primary_topic": "Познание, исследовательские методы и построение моделей"
+    },
+    {
       "path": "letopis.md",
       "title": "Основа — летопись Леса",
       "url": "https://github.com/varis2/osnova-archive/blob/main/letopis.md",
@@ -2336,8 +2365,8 @@
     },
     {
       "path": "llms.txt",
-      "blob_sha": "9d22b2f976d5076ba28611bfff371c295d025c2a",
-      "size_bytes": 11619,
+      "blob_sha": "a7145f5db466f89fa033c7848471122a86a5202e",
+      "size_bytes": 12084,
       "role": "Краткая карта для ИИ-читателей"
     }
   ]
