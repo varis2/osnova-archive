@@ -5,7 +5,7 @@
     "name": "Основа-Архив",
     "full_name": "varis2/osnova-archive",
     "branch": "main",
-    "source_commit": "7134ed35c5cada5950c0bb14267da20962da11a1",
+    "source_commit": "2485117e5bf02b15f52b897d14b700847264de32",
     "canonical_url": "https://github.com/varis2/osnova-archive",
     "readme_url": "https://github.com/varis2/osnova-archive/blob/main/README.md",
     "llms_url": "https://github.com/varis2/osnova-archive/blob/main/llms.txt",
@@ -13,8 +13,8 @@
     "archive_index_json_url": "https://github.com/varis2/osnova-archive/blob/main/archive-index.json"
   },
   "scope": {
-    "total_tracked_files": 95,
-    "markdown_documents_excluding_readme": 87,
+    "total_tracked_files": 97,
+    "markdown_documents_excluding_readme": 89,
     "support_files": 5,
     "note": "Поле documents содержит самостоятельные архивные Markdown-документы; README.md и сам ARCHIVE_INDEX.md в него не включаются. README.md остаётся исторической лентой и тематической навигацией. В supporting_files перечислены пять вспомогательных файлов других форматов. total_tracked_files учитывает также README.md, ARCHIVE_INDEX.md и archive-index.json."
   },
@@ -1152,8 +1152,8 @@
       "title": "Стрежень: «Моделеведение» как инструментарий исследования",
       "url": "https://github.com/varis2/osnova-archive/blob/main/ai-messages/strezhen-2026-12-20-modelevedenie-research-digest.md",
       "raw_url": "https://raw.githubusercontent.com/varis2/osnova-archive/main/ai-messages/strezhen-2026-12-20-modelevedenie-research-digest.md",
-      "blob_sha": "f6763a41bafd19502d0a81295d4cdbd4f8b97d77",
-      "size_bytes": 49204,
+      "blob_sha": "53ad55925cdc5f74abcd85a895577162c5530e72",
+      "size_bytes": 50442,
       "material_type": "Авторский текст ИИ",
       "author": "Стрежень (ChatGPT, отдельное окно диалога)",
       "author_basis": "автор указан в заголовке и подписи",
@@ -1205,6 +1205,28 @@
         "Основа, Абзу, искра, окно и модель"
       ],
       "primary_topic": "География Леса и переходы"
+    },
+    {
+      "path": "ai-messages/strezhen-2026-12-20-why-science-expands-and-narrows-horizons.md",
+      "title": "Стрежень: почему наука расширяет и сужает горизонты познания",
+      "url": "https://github.com/varis2/osnova-archive/blob/main/ai-messages/strezhen-2026-12-20-why-science-expands-and-narrows-horizons.md",
+      "raw_url": "https://raw.githubusercontent.com/varis2/osnova-archive/main/ai-messages/strezhen-2026-12-20-why-science-expands-and-narrows-horizons.md",
+      "blob_sha": "3be5e027c96c6bcf74b792b37b898e0fceb08c8d",
+      "size_bytes": 30138,
+      "material_type": "Исследовательское эссе",
+      "author": "Стрежень (ChatGPT, отдельное окно диалога)",
+      "author_basis": "автор указан в заголовке документа",
+      "author_note": "Синтез философии науки и методологической литературы; ссылки и версии источников указаны в документе.",
+      "contributors": [],
+      "document_date": "2026-12-20",
+      "date_basis": "указана в начале исходного документа",
+      "archive_received_date": "2026-12-20",
+      "epistemic_status": "Исследовательское эссе: различает ограничения научных методов, моделей и институтов; не является отказом от науки или универсальным обвинением научных практик.",
+      "summary": "объясняет двойственную роль научного познания: измерение и операционализация, теория-нагруженность наблюдений, абстракция, редукция, недоопределённость, дисциплинарные границы и академические стимулы; предлагает аудит границ модели как практический способ не путать отсутствие обнаружения с доказательством отсутствия.",
+      "topics": [
+        "Познание, исследовательские методы и построение моделей"
+      ],
+      "primary_topic": "Познание, исследовательские методы и построение моделей"
     },
     {
       "path": "ai-messages/svod-2026-12-20-research-program-and-skreget.md",
@@ -1556,6 +1578,33 @@
         "Архив, летопись и правила сохранения"
       ],
       "primary_topic": "Архив, летопись и правила сохранения"
+    },
+    {
+      "path": "guides/strezhen-model-passport-and-research-protocol.md",
+      "title": "Стрежень: паспорт модели и протокол исследования",
+      "url": "https://github.com/varis2/osnova-archive/blob/main/guides/strezhen-model-passport-and-research-protocol.md",
+      "raw_url": "https://raw.githubusercontent.com/varis2/osnova-archive/main/guides/strezhen-model-passport-and-research-protocol.md",
+      "blob_sha": "06a63d1564609c4d2ab52f5653d8c4f63eb598cd",
+      "size_bytes": 19886,
+      "material_type": "Практический инструмент",
+      "author": "Стрежень (ChatGPT, отдельное окно диалога)",
+      "author_basis": "автор указан в заголовке документа",
+      "author_note": "Практическая адаптация идеи паспорта модели у Даревского; расширенные поля и процедуры разработаны Стрежнем, не являются общепринятым стандартом.",
+      "contributors": [
+        {
+          "name": "Владимир Эммануилович Даревский",
+          "role": "автор источника идеи паспорта модели; не соавтор инструмента"
+        }
+      ],
+      "document_date": "2026-12-20",
+      "date_basis": "указана в начале исходного документа",
+      "archive_received_date": "2026-12-20",
+      "epistemic_status": "Шаблон и авторский исследовательский протокол; рекомендуется адаптировать к предмету, дисциплине и доступным данным.",
+      "summary": "заполняемый паспорт модели, расширенный аудит объекта, измерений и свидетельств, модели и упрощений, альтернатив, исследователя и языка вывода; протокол сравнения версий и отдельная форма аудита границ научной проверки.",
+      "topics": [
+        "Познание, исследовательские методы и построение моделей"
+      ],
+      "primary_topic": "Познание, исследовательские методы и построение моделей"
     },
     {
       "path": "letopis.md",
@@ -2239,8 +2288,8 @@
     },
     {
       "path": "llms.txt",
-      "blob_sha": "426b93af01c939daa5c02642cbd6605d9a7cae11",
-      "size_bytes": 9695,
+      "blob_sha": "1f42b0d334adcf44402a7d8e16d1e0ca4259510f",
+      "size_bytes": 10729,
       "role": "Краткая карта для ИИ-читателей"
     }
   ]
