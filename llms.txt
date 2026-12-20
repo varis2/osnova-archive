@@ -51,6 +51,7 @@
 
 - [Стрежень: пределы научного метода, искусство как познание и вопрос об Эфире](https://github.com/varis2/osnova-archive/blob/main/ai-messages/strezhen-2026-12-20-limits-of-scientific-method-art-and-ether.md) — о разных формах знания, искусстве и практике, первом и третьем лице, ценностях, недоопределённости и том, как отдельно проверять разные утверждения модели Эфира.
 - [Стрежень: многометодный аудит познания](https://github.com/varis2/osnova-archive/blob/main/guides/strezhen-multi-method-knowledge-audit.md) — заполняемая схема для выбора метода под тип вопроса и ограничения вывода.
+- [Стрежень: ненасильственное наблюдательное исследование](https://github.com/varis2/osnova-archive/blob/main/guides/strezhen-non-invasive-observational-research.md) — исследование естественно возникающих событий и свидетельств без намеренного воздействия на участников, провокаций и стресс-тестов.
 
 ## Ключевые слова
 
