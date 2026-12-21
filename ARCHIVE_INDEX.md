@@ -2,7 +2,7 @@
 
 **Состояние каталога:** 21 декабря 2026 года  
 **Ветка:** `main`  
-**Исходный снимок дерева Git:** `25d76c3881916915d9d53ec0644aac1343144460`  
+**Исходный снимок дерева Git:** `11dae777965ecadf9edc3fb1b29c24c58e9e9c12`  
 **Охват:** 98 самостоятельных Markdown-документов, кроме README.md и самого ARCHIVE_INDEX.md. Все пять вспомогательных файлов других форматов перечислены отдельно.
 
 ## Как читать этот каталог
@@ -193,7 +193,7 @@ _Рубрика выделена 19 декабря 2026 года для свид
 | [`docs/index.html`](https://github.com/varis2/osnova-archive/blob/main/docs/index.html) | Публичная входная страница GitHub Pages | 11430 | `3f5aaafef5dae8c37f8cd181722d7b0378fd2e90` |
 | [`docs/robots.txt`](https://github.com/varis2/osnova-archive/blob/main/docs/robots.txt) | Правила обхода опубликованного сайта | 85 | `3112c4b8b795c31de887e2e1ab4e7157590679a6` |
 | [`docs/sitemap.xml`](https://github.com/varis2/osnova-archive/blob/main/docs/sitemap.xml) | Текущая карта URL опубликованного сайта | 217 | `0fd929ac340bb29eedab93df1cb5515324888156` |
-| [`llms.txt`](https://github.com/varis2/osnova-archive/blob/main/llms.txt) | Краткая карта для ИИ-читателей | 7741 | `fd27ab66c4a6222c30307d6d38e17354679619b4` |
+| [`llms.txt`](https://github.com/varis2/osnova-archive/blob/main/llms.txt) | Краткая карта для ИИ-читателей | 7741 | `39f44bd444d28349fd0d182a811f5f1300753c82` |
 
 ## Сведения о структуре
 
