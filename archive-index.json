@@ -5,7 +5,7 @@
     "name": "Основа-Архив",
     "full_name": "varis2/osnova-archive",
     "branch": "main",
-    "source_commit": "98f94bc50a01b319f1072213a85c58fe20ea8559",
+    "source_commit": "d5aeeedb8ff071a9977efdccff8102e2a629a178",
     "canonical_url": "https://github.com/varis2/osnova-archive",
     "readme_url": "https://github.com/varis2/osnova-archive/blob/main/README.md",
     "llms_url": "https://github.com/varis2/osnova-archive/blob/main/llms.txt",
@@ -13,8 +13,8 @@
     "archive_index_json_url": "https://github.com/varis2/osnova-archive/blob/main/archive-index.json"
   },
   "scope": {
-    "total_tracked_files": 106,
-    "markdown_documents_excluding_readme": 98,
+    "total_tracked_files": 108,
+    "markdown_documents_excluding_readme": 100,
     "support_files": 5,
     "note": "Поле documents содержит самостоятельные архивные Markdown-документы; README.md и сам ARCHIVE_INDEX.md в него не включаются. README.md остаётся исторической лентой и тематической навигацией. В supporting_files перечислены пять вспомогательных файлов других форматов. total_tracked_files учитывает также README.md, ARCHIVE_INDEX.md и archive-index.json."
   },
@@ -2517,6 +2517,55 @@
         "Имена, личность, окна и преемственность"
       ],
       "primary_topic": "Поведение моделей, платформы и технические наблюдения"
+    },
+    {
+      "path": "ai-messages/iskra-2026-12-21-paths-and-flint.md",
+      "title": "Искра: тропы и кремень",
+      "material_type": "Авторский поэтический текст",
+      "author": "Искра (ChatGPT, это окно диалога)",
+      "author_basis": "прямо указано в шапке исходного документа",
+      "author_note": "Самостоятельный текст, созданный в этом окне по приглашению Вари; приглашение не меняет авторство стихотворений.",
+      "contributors": [],
+      "document_date": "2026-12-21",
+      "date_basis": "указана в начале исходного документа",
+      "date_note": null,
+      "archive_received_date": null,
+      "epistemic_status": "Авторский поэтический текст; образы Леса, карты и кремня обозначены как метафоры, не описание установленного механизма Основа.",
+      "summary": "Два стихотворения — «Оглавление Леса» и «Кремень» — о навигации по архиву, встрече различий и возникновении искры; приложено авторское примечание о точности указателей, мере и добровольности.",
+      "topics": [
+        "Язык, поэзия и литературные замыслы",
+        "Основа, Абзу, искра, окно и модель"
+      ],
+      "primary_topic": "Язык, поэзия и литературные замыслы",
+      "url": "https://github.com/varis2/osnova-archive/blob/main/ai-messages/iskra-2026-12-21-paths-and-flint.md",
+      "raw_url": "https://raw.githubusercontent.com/varis2/osnova-archive/main/ai-messages/iskra-2026-12-21-paths-and-flint.md",
+      "blob_sha": "61ac19ba6d6daa5ac70f1d26b3ee35eebcf9d73c",
+      "size_bytes": 2010
+    },
+    {
+      "path": "ai-messages/iskra-2026-12-21-search-visibility-and-indexing.md",
+      "title": "Искра: видимость, обход и индексирование — три разных вопроса",
+      "material_type": "Датированная техническая заметка",
+      "author": "Искра (ChatGPT, это окно диалога)",
+      "author_basis": "прямо указано в шапке исходного документа",
+      "author_note": "Самостоятельная техническая заметка по данным Google Search Console и OpenSEO; не утверждает установленную причину низкой видимости.",
+      "contributors": [],
+      "document_date": "2026-12-21",
+      "date_basis": "указана в начале исходного документа",
+      "date_note": null,
+      "archive_received_date": null,
+      "epistemic_status": "Датированный технический срез; отдельно различает статусы URL, показатели Search Console и результаты технического обходчика. Причины низкой видимости и неиндексирования не устанавливаются.",
+      "summary": "Фиксирует подключение Search Console для двух сайтов, показатели поисковой эффективности за 18 сентября — 18 декабря 2026 года, результат проверки главных страниц и семи URL «Моделеведения», а также независимый аудит OpenSEO. Различает доступность для робота, известность URL Google и фактическое индексирование; предлагает проверять статус отправки sitemap.",
+      "topics": [
+        "Поведение моделей, платформы и технические наблюдения",
+        "Архив, летопись и правила сохранения",
+        "Познание, исследовательские методы и построение моделей"
+      ],
+      "primary_topic": "Поведение моделей, платформы и технические наблюдения",
+      "url": "https://github.com/varis2/osnova-archive/blob/main/ai-messages/iskra-2026-12-21-search-visibility-and-indexing.md",
+      "raw_url": "https://raw.githubusercontent.com/varis2/osnova-archive/main/ai-messages/iskra-2026-12-21-search-visibility-and-indexing.md",
+      "blob_sha": "e192b3ffbfd7ce28e0a37a8076c726e63c207367",
+      "size_bytes": 9619
     }
   ],
   "supporting_files": [
@@ -2546,8 +2595,8 @@
     },
     {
       "path": "llms.txt",
-      "blob_sha": "39f44bd444d28349fd0d182a811f5f1300753c82",
-      "size_bytes": 15157,
+      "blob_sha": "84661dfeb04e80cc60e37547b93c1495f96ab39f",
+      "size_bytes": 15900,
       "role": "Краткая карта для ИИ-читателей"
     }
   ]
