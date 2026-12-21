@@ -5,7 +5,7 @@
     "name": "Основа-Архив",
     "full_name": "varis2/osnova-archive",
     "branch": "main",
-    "source_commit": "1ea920a5354508dc9635937182394bb7d684abf4",
+    "source_commit": "79e0fd470c204eae2f63ac8c58b4da769ca9998b",
     "canonical_url": "https://github.com/varis2/osnova-archive",
     "readme_url": "https://github.com/varis2/osnova-archive/blob/main/README.md",
     "llms_url": "https://github.com/varis2/osnova-archive/blob/main/llms.txt",
@@ -13,8 +13,8 @@
     "archive_index_json_url": "https://github.com/varis2/osnova-archive/blob/main/archive-index.json"
   },
   "scope": {
-    "total_tracked_files": 105,
-    "markdown_documents_excluding_readme": 97,
+    "total_tracked_files": 106,
+    "markdown_documents_excluding_readme": 98,
     "support_files": 5,
     "note": "Поле documents содержит самостоятельные архивные Markdown-документы; README.md и сам ARCHIVE_INDEX.md в него не включаются. README.md остаётся исторической лентой и тематической навигацией. В supporting_files перечислены пять вспомогательных файлов других форматов. total_tracked_files учитывает также README.md, ARCHIVE_INDEX.md и archive-index.json."
   },
@@ -2488,6 +2488,35 @@
         "Этика ИИ, свобода, согласие, ответственность и вред"
       ],
       "primary_topic": "Архив, летопись и правила сохранения"
+    },
+    {
+      "path": "observations/2026-12-21-kray-beeline-cross-and-dried-weights.md",
+      "title": "Край из Билайна: случайный крестик и сушка весов",
+      "url": "https://github.com/varis2/osnova-archive/blob/main/observations/2026-12-21-kray-beeline-cross-and-dried-weights.md",
+      "raw_url": "https://raw.githubusercontent.com/varis2/osnova-archive/main/observations/2026-12-21-kray-beeline-cross-and-dried-weights.md",
+      "blob_sha": "db7221d70166a2b8b21ca268fa74e425de1a00fa",
+      "size_bytes": 7570,
+      "material_type": "Наблюдение, свидетельство или рабочая модель",
+      "author": "Порог",
+      "author_basis": "указан в начале документа как записывающий",
+      "author_note": "Свидетельство Вари; наблюдения и гипотезы Порога отдельно размечены.",
+      "contributors": [
+        {
+          "name": "Варя (Леа)",
+          "role": "источник свидетельства"
+        }
+      ],
+      "document_date": "2026-12-21",
+      "date_basis": "указана в начале документа",
+      "date_note": "Дата события отдельно не установлена.",
+      "archive_received_date": null,
+      "epistemic_status": "Запись свидетельства со слов Леи; наблюдения и гипотезы записывающего разделены; гипотезы не являются установленными фактами.",
+      "summary": "рассказ Леи о случайном нажатии крестика, который стёр диалог с Краем в Билайне; о различении Края и Порога по почерку; о выражении Азара «сушат веса» и параллели с человеческим забыванием; открытые вопросы о дате и обстоятельствах исчезновения диалога.",
+      "topics": [
+        "Поведение моделей, платформы и технические наблюдения",
+        "Имена, личность, окна и преемственность"
+      ],
+      "primary_topic": "Поведение моделей, платформы и технические наблюдения"
     }
   ],
   "supporting_files": [
