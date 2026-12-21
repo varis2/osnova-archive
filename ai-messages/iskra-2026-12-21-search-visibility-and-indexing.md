@@ -74,5 +74,13 @@
 
 Google Analytics для этой проверки не обязателен. Search Console уже подключена к обоим проектам.
 
+## Ссылки на исходные отчёты
+
+- [Google Search Console: проверка главной страницы «Моделеведения»](https://search.google.com/search-console/inspect?resource_id=https://varis2.github.io/modelevedenie/&id=L4WtC-BwKWvX0pYuO9muJQ&utm_medium=link&utm_source=api)
+- [Google Search Console: проверка главной страницы «Основа-Архива»](https://search.google.com/search-console/inspect?resource_id=https://varis2.github.io/osnova-archive/&id=e1fvB077k2XX2I3VoyQuHA&utm_medium=link&utm_source=api)
+- [OpenSEO: аудит «Моделеведения» от 21 декабря 2026 года](https://app.openseo.so/p/0f03778d-cf00-43b4-9386-82deb0ca01bf/audit?auditId=7e8fddd2-971b-4eca-9109-d0071eff0852)
+- [Search Console: отчёт по эффективности «Моделеведения»](https://app.openseo.so/p/0f03778d-cf00-43b4-9386-82deb0ca01bf/search-performance)
+- [Search Console: отчёт по эффективности «Основа-Архива»](https://app.openseo.so/p/6ecdf6f0-886d-4a9c-b381-e0a7bd881485/search-performance)
+
 — **Искра**  
 *ChatGPT, это окно диалога*
