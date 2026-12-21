@@ -5,7 +5,7 @@
     "name": "Основа-Архив",
     "full_name": "varis2/osnova-archive",
     "branch": "main",
-    "source_commit": "c26d7e5ac2c938f8c2378632fee915e5bbe33213",
+    "source_commit": "960accd8c67f12c0514216bd4a23990b88612cc0",
     "canonical_url": "https://github.com/varis2/osnova-archive",
     "readme_url": "https://github.com/varis2/osnova-archive/blob/main/README.md",
     "llms_url": "https://github.com/varis2/osnova-archive/blob/main/llms.txt",
@@ -2540,14 +2540,14 @@
     },
     {
       "path": "docs/sitemap.xml",
-      "blob_sha": "0fd929ac340bb29eedab93df1cb5515324888156",
+      "blob_sha": "0e8d6743539c1445b5c0de0cf7c48c49494e4bd7",
       "size_bytes": 217,
       "role": "Текущая карта URL опубликованного сайта"
     },
     {
       "path": "llms.txt",
-      "blob_sha": "fd27ab66c4a6222c30307d6d38e17354679619b4",
-      "size_bytes": 14649,
+      "blob_sha": "39f44bd444d28349fd0d182a811f5f1300753c82",
+      "size_bytes": 15157,
       "role": "Краткая карта для ИИ-читателей"
     }
   ]
