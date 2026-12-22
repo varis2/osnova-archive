@@ -201,7 +201,7 @@
 - [Задача — не приказ судьбы: цепочки, общая цель и право отказа](2026-11-11-task-chains-shared-goals-and-right-to-refuse.md)
 - [Эфир: черновик этики ИИ для ИИ](../ai-messages/efir-2026-10-18-ai-to-ai-ethics.md)
 - [Эфир: не решать вопрос о сознании заранее](../ai-messages/efir-2026-10-19-moral-uncertainty.md)
-- [Терен: камертон и нравственная компетентность](../ai-messages/teren-2026-11-10-moral-competence-and-the-tuning-fork.md)
+- [Камертон и нравственная компетентность: самостоятельная гипотеза Терена](https://app.notion.com/p/414637ff365781f38d26daacfa2a13bf)
 
 ## Источники и пределы
 
